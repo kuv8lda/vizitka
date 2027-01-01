@@ -30,7 +30,7 @@
       image.width = 800; image.height = 500;
       const note = document.createElement('p');
       note.className = 'video-error';
-      note.textContent = 'Видео не загрузилось. Вы можете посмотреть запись диалога по ссылке рядом.';
+      note.textContent = 'Видео не загрузилось. Вы можете открыть демо бота по ссылке рядом.';
       player.replaceChildren(image, note);
       note.setAttribute('role','status');
     };
