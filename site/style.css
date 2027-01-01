@@ -22,3 +22,7 @@
 .video-player>img{display:block;width:100%;height:100%;object-fit:contain;max-height:none!important;margin:0;border:0!important;box-shadow:none!important;border-radius:0!important}.video-player .video-error{position:absolute;left:0;right:0;bottom:0;background:#142b49;color:white!important;margin:0;padding:10px;font-size:13px;line-height:1.4;max-width:none!important}
 
 .service-grid .construction-link{display:inline-flex;align-items:center;min-height:44px;color:#2257c8;text-decoration:underline;text-underline-offset:3px;font-size:14px;font-weight:650;margin-top:8px}
+
+/* R19: two compact real-project cards, without recycled screenshots. */
+.grid.case-compact-grid .card{grid-template-rows:auto;min-width:0}.case-compact .copy{height:100%;justify-content:flex-start}.case-compact .copy>p{margin:0}.case-compact .proof-links{margin-top:auto;padding-top:10px}.case-facts{display:flex;align-items:center;gap:14px;width:100%;margin-top:5px;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:#435d75}.case-facts strong{font-size:clamp(2rem,4vw,2.7rem);line-height:1;font-weight:800;letter-spacing:-.05em;color:var(--ink)}.case-facts span{font-size:13px;line-height:1.45}.case-compact .proof-links .primary{max-width:100%;text-align:center;white-space:normal}.grid.case-compact-grid{align-items:stretch}
+@media(max-width:760px){.case-compact .copy{padding:24px}.case-facts{margin-top:0}}
