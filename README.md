@@ -2,6 +2,8 @@
 
 [Russian version](README-ru.md)
 
+**Current website:** [kuv8lda.dev](https://kuv8lda.dev/) runs the verified [R17 release](https://github.com/kuv8lda/vizitka/tree/release/r17-portfolio), including the original order recording, interactive panel demo, and Telegram brief form. The source and screenshots below describe the historical original portfolio retained on this branch.
+
 A Python developer's portfolio website built with pure HTML, CSS, and JavaScript. No build tools, frameworks, or npm dependencies are required.
 
 ## Demonstration
