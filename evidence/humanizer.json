@@ -1,0 +1,63 @@
+{
+  "score": 92,
+  "band": "чисто",
+  "penalties": [
+    {
+      "reason": "рваная медитативность: 1 цепочка обрывков по 3+ подряд (самая длинная 3)",
+      "points": -8
+    }
+  ],
+  "notes": [],
+  "genre": "marketing",
+  "readiness": [],
+  "words": 61,
+  "hard_bans": [],
+  "hard_ban_count": 0,
+  "markers": [],
+  "marker_count": 0,
+  "muted_by_genre": {
+    "hard_bans": 0,
+    "markers": 0
+  },
+  "rhythm": {
+    "sentences": 12,
+    "words": 61,
+    "mean_len": 5.1,
+    "stdev_len": 3.1,
+    "cv_len": 0.619,
+    "min_len": 2,
+    "max_len": 12,
+    "short_share": 0.583,
+    "long_share": 0.0,
+    "em_dash": 0,
+    "ellipsis": 0,
+    "parentheses": 0,
+    "questions": 0,
+    "staccato_runs": 1,
+    "staccato_max": 3
+  },
+  "morph": {
+    "nouns": 28,
+    "verbs": 13,
+    "noun_verb_ratio": 2.15,
+    "nominalizations": 0,
+    "tokens": 60
+  },
+  "structure": {
+    "paragraphs": 1,
+    "para_mean_sent": 12,
+    "para_cv": 0.0,
+    "list_items": 0,
+    "listicle_share": 0.0,
+    "title_case_headings": 0,
+    "truncated_ending": false
+  },
+  "lexical": {
+    "tokens": 60,
+    "mattr": 0.9273809523809524
+  },
+  "repeats": {
+    "tokens": 60,
+    "phrases": []
+  }
+}

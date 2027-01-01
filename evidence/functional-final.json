@@ -1,0 +1,134 @@
+[
+  {
+    "w": 320,
+    "h": 640,
+    "before": 0,
+    "config": {
+      "paused": true,
+      "autoplay": false,
+      "preload": "none",
+      "controls": true,
+      "canPlay": "probably",
+      "focused": true
+    },
+    "after": {
+      "currentTime": 0.7548,
+      "paused": false,
+      "error": null,
+      "readyState": 4,
+      "duration": 28.24,
+      "visualCues": 6
+    },
+    "loaded": 1,
+    "gallery": true,
+    "axe": {
+      "v": [],
+      "i": []
+    },
+    "overflow": false,
+    "name": true,
+    "link": 1,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "before": 0,
+    "config": {
+      "paused": true,
+      "autoplay": false,
+      "preload": "none",
+      "controls": true,
+      "canPlay": "probably",
+      "focused": true
+    },
+    "after": {
+      "currentTime": 0.7961,
+      "paused": false,
+      "error": null,
+      "readyState": 4,
+      "duration": 28.24,
+      "visualCues": 6
+    },
+    "loaded": 1,
+    "gallery": true,
+    "axe": {
+      "v": [],
+      "i": []
+    },
+    "overflow": false,
+    "name": true,
+    "link": 1,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "before": 0,
+    "config": {
+      "paused": true,
+      "autoplay": false,
+      "preload": "none",
+      "controls": true,
+      "canPlay": "probably",
+      "focused": true
+    },
+    "after": {
+      "currentTime": 0.7653,
+      "paused": false,
+      "error": null,
+      "readyState": 4,
+      "duration": 28.24,
+      "visualCues": 6
+    },
+    "loaded": 1,
+    "gallery": true,
+    "axe": {
+      "v": [],
+      "i": []
+    },
+    "overflow": false,
+    "name": true,
+    "link": 1,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "before": 0,
+    "config": {
+      "paused": true,
+      "autoplay": false,
+      "preload": "none",
+      "controls": true,
+      "canPlay": "probably",
+      "focused": true
+    },
+    "after": {
+      "currentTime": 0.7843,
+      "paused": false,
+      "error": null,
+      "readyState": 4,
+      "duration": 28.24,
+      "visualCues": 6
+    },
+    "loaded": 1,
+    "gallery": true,
+    "axe": {
+      "v": [],
+      "i": []
+    },
+    "overflow": false,
+    "name": true,
+    "link": 1,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  }
+]

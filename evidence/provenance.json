@@ -1,0 +1,99 @@
+{
+  "baseline": {
+    "brief.js": "bd8273d88d2386f53a20599cd0d518411a434df185eea34aa37b261aa05f91d6",
+    "brief.txt": "dc8ea59f5ccf7f9914df253ff8dbcfb2f269278bf1b0f54c4ba4e1195ae9373d",
+    "style.css": "b596f0f6ec9febda9c1839d6847205bd58c01d1768d0767433332100b9c1d09e",
+    "index.html": "4d59422136ea4b2dce21a05426e42325d8e803c73eb295605b0e426e41cd6221",
+    "khlebny-den-bot/main.js": "60792c59d7e110331f82da97e6f43e161c9088ad0a830b4b79546ebd9b3e4a65",
+    "khlebny-den-bot/style.css": "d20f9bdf1552498f0a991857db71f344ab7aad174ff182ff6a439349101548cd",
+    "khlebny-den-bot/index.html": "4ed7862e45218ccbc6f362e8f8a9b4ed7c04ffcf78ccfe12ca69c8958dc29e7f",
+    "assets/vizitka.webp": "5f894c25abd476ec0b12a17ab378bde178957ecd505ce90f8043b7268794029b",
+    "assets/bot.webp": "b078fb790fdf8953041061d5fee5f6153cc061e8a9e2d4fa34456b2b6141aab2",
+    "assets/panel.webp": "8d5d8676385392a64bfe14dc71aa98925ccd53d64990415f4fecf3a5a55ae465",
+    "assets/favicon.svg": "318bc5f08ea730354b10032d27b7f84921c70b5d03c363cb02e3dab127ac430c"
+  },
+  "candidate": {
+    "brief.js": "bd8273d88d2386f53a20599cd0d518411a434df185eea34aa37b261aa05f91d6",
+    "brief.txt": "dc8ea59f5ccf7f9914df253ff8dbcfb2f269278bf1b0f54c4ba4e1195ae9373d",
+    "proof.js": "fa6f7e387baee5afbe4e0761483901f6c3001ad12a84981051f029d96222bb4c",
+    "style.css": "7a637cbf6a3a8ee3c14cad56424f27df54304a374930ce439b4cdae4edad5eae",
+    "index.html": "1679a23745c49912edc8edcae036a687512fc902f1970fee3c2689e4a2df6219",
+    "khlebny-den-bot/main.js": "60792c59d7e110331f82da97e6f43e161c9088ad0a830b4b79546ebd9b3e4a65",
+    "khlebny-den-bot/style.css": "d20f9bdf1552498f0a991857db71f344ab7aad174ff182ff6a439349101548cd",
+    "khlebny-den-bot/index.html": "4ed7862e45218ccbc6f362e8f8a9b4ed7c04ffcf78ccfe12ca69c8958dc29e7f",
+    "construction/style.css": "df9741a0fd92071c909b45a3ee621d5ac76d729ecba7d2cea157f81475a19afa",
+    "construction/index.html": "8c7b6fa3b5dff17bc92ebffe781dd0c72d1e9878c7a4e9ea8cb26cf0c4048bb6",
+    "assets/demo-bot-poster.webp": "a9b6ad92728a1c738e7a5574965551b441078003ccfc46ff85e9454ef620042d",
+    "assets/panel-720.webp": "e81b99df35e2b67d90c8aa298c689df03551dc29084c5e6f1c91d4c371ff403c",
+    "assets/vizitka.webp": "5f894c25abd476ec0b12a17ab378bde178957ecd505ce90f8043b7268794029b",
+    "assets/bot.webp": "b078fb790fdf8953041061d5fee5f6153cc061e8a9e2d4fa34456b2b6141aab2",
+    "assets/panel.webp": "8d5d8676385392a64bfe14dc71aa98925ccd53d64990415f4fecf3a5a55ae465",
+    "assets/panel-order-list.webp": "97d7abc39a151fbbf0fca52c1d158703b6f0315520eca7ee906cb6eeeeccd65d",
+    "assets/panel-mobile.webp": "98670c4599f8b7c73a81a62a51a960ddeeaac3b27fa9f9cd1a6be257f09fca56",
+    "assets/vizitka-720.webp": "b2a5c1eefdf38014039e439817b6994afd0c41ff2319b8c2b4ed10c281925da6",
+    "assets/favicon.svg": "318bc5f08ea730354b10032d27b7f84921c70b5d03c363cb02e3dab127ac430c"
+  },
+  "changed": [
+    "assets/demo-bot-poster.webp",
+    "assets/panel-720.webp",
+    "assets/panel-mobile.webp",
+    "assets/panel-order-list.webp",
+    "assets/vizitka-720.webp",
+    "construction/index.html",
+    "construction/style.css",
+    "index.html",
+    "proof.js",
+    "style.css"
+  ],
+  "unchanged": [
+    "assets/bot.webp",
+    "assets/favicon.svg",
+    "assets/panel.webp",
+    "assets/vizitka.webp",
+    "brief.js",
+    "brief.txt",
+    "khlebny-den-bot/index.html",
+    "khlebny-den-bot/main.js",
+    "khlebny-den-bot/style.css"
+  ],
+  "git_blobs": {
+    "site/brief.js": "ed12486f0ef3084c8c24bd30839548edc1f576e9",
+    "site/brief.txt": "5888afbfcf10b9e201fc262ea68afc2f6b83b57c",
+    "site/proof.js": "b01c3519c4789be1f71ba2b22870d076020f8b3f",
+    "site/style.css": "80eeef260b20a7aac303011583006521bc6d55b3",
+    "site/index.html": "7249b588756c90e44be996636440533453db7d89",
+    "site/khlebny-den-bot/main.js": "065ff8552dd57a935d926dd08bc35164da725ca9",
+    "site/khlebny-den-bot/style.css": "be15efc78919d3562cce3a22b83abc2f21f7b45c",
+    "site/khlebny-den-bot/index.html": "74335d25a06f8eb21b2d1f43f8b976d7d31f1384",
+    "site/construction/style.css": "ad799960c1d1f860febfcd96b49cc651277cbf67",
+    "site/construction/index.html": "549c26b1f3e4b3e7d7a936a0b236a25ba416ef43",
+    "site/assets/demo-bot-poster.webp": "17e3f8adabeb6af0d6c5e6dc862af77858909d8d",
+    "site/assets/panel-720.webp": "7e4c1e4974e8b193c20fb4e6829162e387cd9cb0",
+    "site/assets/vizitka.webp": "bb09e728e9da4c211a6d441387fd1979476ae0de",
+    "site/assets/bot.webp": "7d415ddd8960a15f442da92eedcea1a65f9353fd",
+    "site/assets/panel.webp": "c170f61a19fdd51b3dd2847d2750401ec95a1017",
+    "site/assets/panel-order-list.webp": "eedb2c10c98a73ad02b1a8dca6fc3e19bd109353",
+    "site/assets/panel-mobile.webp": "58cb92c7dc8a39fe3034e7c7be90240f551b5f30",
+    "site/assets/vizitka-720.webp": "fcf1386b87496522fe690e4178d63458f1a5b1bf",
+    "site/assets/favicon.svg": "47dfc6a01c3d1ce6710a708e369536dad45ac569"
+  },
+  "separate_media": {
+    "site/media/order-demo-v1.mp4": {
+      "sha256": "88b6dd9d8df20d700620fe4f96caac38fd05624c51cd791d9934279b6729d54c",
+      "git_blob": "da7531f4d9a343ec52fef63c36aacd04a829c573",
+      "size": 1299295
+    },
+    "site/media/order-demo-v1.vtt": {
+      "sha256": "999d3f05906df1ea97663ea132cb119c1782f5c0b6c5320ad544a56ae58c92ff",
+      "git_blob": "be98257cfcf7944ec8f5e20f687ef7f06441332d",
+      "size": 626
+    },
+    "site/construction/vor-checked.xlsx": {
+      "sha256": "df7bddf242016bda5fde8b923e9f26bb95c6f4d096b361230916d8669753922d",
+      "git_blob": "1a1f548d258131825f1518cf51aa022b55eac593",
+      "size": 12464
+    }
+  },
+  "construction_text_exact": true,
+  "construction_original_sha256": "a3ea4ba1e0f6682a5948904b3f834f746710115e5eaf5700bfebbfaf936bc206"
+}

@@ -1,0 +1,43 @@
+'use strict';
+(() => {
+  const start = document.getElementById('order-play');
+  const player = document.getElementById('order-player');
+  if (!start || !player) return;
+  start.addEventListener('click', () => {
+    const video = document.createElement('video');
+    video.id = 'order-video';
+    video.controls = true;
+    video.preload = 'none';
+    video.playsInline = true;
+    video.width = 1280;
+    video.height = 800;
+    video.tabIndex = 0;
+    video.poster = 'assets/demo-bot-poster.webp';
+    video.setAttribute('aria-label', 'Запись сквозного тестового заказа от Telegram-бота до админ-панели');
+    const source = document.createElement('source');
+    source.src = '/media/order-demo-v1.mp4';
+    source.type = 'video/mp4';
+    const track = document.createElement('track');
+    track.kind = 'captions';
+    track.src = '/media/order-demo-v1.vtt';
+    track.srclang = 'ru';
+    track.label = 'Описание действий';
+    video.append(source, track);
+    const fallback = () => {
+      const image = document.createElement('img');
+      image.src = 'assets/demo-bot-poster.webp';
+      image.alt = 'Кадр из записи оформления вымышленного заказа';
+      image.width = 800; image.height = 500;
+      const note = document.createElement('p');
+      note.className = 'video-error';
+      note.textContent = 'Видео не загрузилось. Вы можете посмотреть запись диалога по ссылке рядом.';
+      player.replaceChildren(image, note);
+      note.setAttribute('role','status');
+    };
+    source.addEventListener('error', fallback, {once:true});
+    video.addEventListener('error', fallback, {once:true});
+    player.replaceChildren(video);
+    video.focus({preventScroll:true});
+    video.play().catch(() => { /* Native controls remain available. */ });
+  }, {once:true});
+})();

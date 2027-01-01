@@ -1,0 +1,617 @@
+[
+  {
+    "variant": "baseline",
+    "w": 390,
+    "h": 844,
+    "cpu": 4,
+    "latency": 100,
+    "bytes": 200000,
+    "n": 1,
+    "domContentLoaded": 585,
+    "load": 587.5999999996275,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      }
+    ],
+    "initialBytes": 15240,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/assets/panel.webp"
+    ],
+    "staticFileBytes": 85466,
+    "anchor": {
+      "ms": 1360.7000000007451,
+      "settled": true,
+      "frames": 65,
+      "maxRafGap": 316.5999999999999,
+      "target": 6373.3125,
+      "y": 6373
+    },
+    "taskMs": 823.5949999999999,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "candidate",
+    "w": 390,
+    "h": 844,
+    "cpu": 4,
+    "latency": 100,
+    "bytes": 200000,
+    "n": 1,
+    "domContentLoaded": 570.2999999998137,
+    "load": 572.2999999998137,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/proof.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel-720.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 18506,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/proof.js",
+      "/assets/panel-720.webp"
+    ],
+    "staticFileBytes": 58968,
+    "anchor": {
+      "ms": 50.80000000018629,
+      "settled": true,
+      "frames": 4,
+      "maxRafGap": 16.699999999999932,
+      "target": 7300.625,
+      "y": 7301
+    },
+    "taskMs": 323.78499999999997,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "baseline",
+    "w": 390,
+    "h": 844,
+    "cpu": 4,
+    "latency": 100,
+    "bytes": 200000,
+    "n": 2,
+    "domContentLoaded": 480.40000000037253,
+    "load": 483.80000000074506,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      }
+    ],
+    "initialBytes": 15240,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/assets/panel.webp"
+    ],
+    "staticFileBytes": 85466,
+    "anchor": {
+      "ms": 1361.9999999994411,
+      "settled": true,
+      "frames": 81,
+      "maxRafGap": 50,
+      "target": 6373.3125,
+      "y": 6373
+    },
+    "taskMs": 424.18600000000004,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "candidate",
+    "w": 390,
+    "h": 844,
+    "cpu": 4,
+    "latency": 100,
+    "bytes": 200000,
+    "n": 2,
+    "domContentLoaded": 519.9000000003725,
+    "load": 523,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/proof.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel-720.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 18506,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/proof.js",
+      "/assets/panel-720.webp"
+    ],
+    "staticFileBytes": 58968,
+    "anchor": {
+      "ms": 48.200000000372484,
+      "settled": true,
+      "frames": 4,
+      "maxRafGap": 16.700000000000045,
+      "target": 7300.625,
+      "y": 7301
+    },
+    "taskMs": 251.474,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "baseline",
+    "w": 390,
+    "h": 844,
+    "cpu": 4,
+    "latency": 100,
+    "bytes": 200000,
+    "n": 3,
+    "domContentLoaded": 486.09999999962747,
+    "load": 488.8999999994412,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      }
+    ],
+    "initialBytes": 15240,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/assets/panel.webp"
+    ],
+    "staticFileBytes": 85466,
+    "anchor": {
+      "ms": 1356.5000000005589,
+      "settled": true,
+      "frames": 82,
+      "maxRafGap": 33.30000000000018,
+      "target": 6373.3125,
+      "y": 6373
+    },
+    "taskMs": 407.017,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "candidate",
+    "w": 390,
+    "h": 844,
+    "cpu": 4,
+    "latency": 100,
+    "bytes": 200000,
+    "n": 3,
+    "domContentLoaded": 474.79999999981374,
+    "load": 474.8999999994412,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/proof.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel-720.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 18506,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/proof.js",
+      "/assets/panel-720.webp"
+    ],
+    "staticFileBytes": 58968,
+    "anchor": {
+      "ms": 44.700000000558816,
+      "settled": true,
+      "frames": 4,
+      "maxRafGap": 16.700000000000045,
+      "target": 7300.625,
+      "y": 7301
+    },
+    "taskMs": 187.257,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "baseline",
+    "w": 1440,
+    "h": 900,
+    "cpu": 1,
+    "latency": 20,
+    "bytes": 1250000,
+    "n": 1,
+    "domContentLoaded": 77.20000000018626,
+    "load": 109.20000000018626,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/bot.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/vizitka.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 15240,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/assets/panel.webp",
+      "/assets/bot.webp",
+      "/assets/vizitka.webp"
+    ],
+    "staticFileBytes": 162916,
+    "anchor": {
+      "ms": 1117.199999999255,
+      "settled": true,
+      "frames": 51,
+      "maxRafGap": 300,
+      "target": 4084.65625,
+      "y": 4085
+    },
+    "taskMs": 389.161,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "candidate",
+    "w": 1440,
+    "h": 900,
+    "cpu": 1,
+    "latency": 20,
+    "bytes": 1250000,
+    "n": 1,
+    "domContentLoaded": 76.90000000037253,
+    "load": 96.70000000018626,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/proof.js",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel-720.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/demo-bot-poster.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 18506,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/proof.js",
+      "/assets/panel-720.webp",
+      "/assets/demo-bot-poster.webp"
+    ],
+    "staticFileBytes": 92108,
+    "anchor": {
+      "ms": 38.69999999981371,
+      "settled": true,
+      "frames": 4,
+      "maxRafGap": 16.69999999999999,
+      "target": 4750.484375,
+      "y": 4750
+    },
+    "taskMs": 52.356,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "baseline",
+    "w": 1440,
+    "h": 900,
+    "cpu": 1,
+    "latency": 20,
+    "bytes": 1250000,
+    "n": 2,
+    "domContentLoaded": 74.90000000037253,
+    "load": 94.90000000037253,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/bot.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/vizitka.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 15240,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/assets/panel.webp",
+      "/assets/bot.webp",
+      "/assets/vizitka.webp"
+    ],
+    "staticFileBytes": 162916,
+    "anchor": {
+      "ms": 1116.1000000001864,
+      "settled": true,
+      "frames": 59,
+      "maxRafGap": 166.60000000000014,
+      "target": 4084.65625,
+      "y": 4085
+    },
+    "taskMs": 260.478,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "candidate",
+    "w": 1440,
+    "h": 900,
+    "cpu": 1,
+    "latency": 20,
+    "bytes": 1250000,
+    "n": 2,
+    "domContentLoaded": 83.1000000005588,
+    "load": 118.1000000005588,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/proof.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel-720.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/demo-bot-poster.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 18506,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/proof.js",
+      "/assets/panel-720.webp",
+      "/assets/demo-bot-poster.webp"
+    ],
+    "staticFileBytes": 92108,
+    "anchor": {
+      "ms": 47.89999999944121,
+      "settled": true,
+      "frames": 4,
+      "maxRafGap": 16.69999999999999,
+      "target": 4750.484375,
+      "y": 4750
+    },
+    "taskMs": 63.391000000000005,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "baseline",
+    "w": 1440,
+    "h": 900,
+    "cpu": 1,
+    "latency": 20,
+    "bytes": 1250000,
+    "n": 3,
+    "domContentLoaded": 79.79999999981374,
+    "load": 106.70000000018626,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/bot.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/vizitka.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 15240,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/assets/panel.webp",
+      "/assets/bot.webp",
+      "/assets/vizitka.webp"
+    ],
+    "staticFileBytes": 162916,
+    "anchor": {
+      "ms": 1113.1999999994412,
+      "settled": true,
+      "frames": 58,
+      "maxRafGap": 183.29999999999995,
+      "target": 4084.65625,
+      "y": 4085
+    },
+    "taskMs": 251.415,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  },
+  {
+    "variant": "candidate",
+    "w": 1440,
+    "h": 900,
+    "cpu": 1,
+    "latency": 20,
+    "bytes": 1250000,
+    "n": 3,
+    "domContentLoaded": 79.3999999994412,
+    "load": 105.3999999994412,
+    "resources": [
+      {
+        "path": "/style.css",
+        "body": 0
+      },
+      {
+        "path": "/brief.js",
+        "body": 0
+      },
+      {
+        "path": "/proof.js",
+        "body": 0
+      },
+      {
+        "path": "/assets/panel-720.webp",
+        "body": 0
+      },
+      {
+        "path": "/assets/demo-bot-poster.webp",
+        "body": 0
+      }
+    ],
+    "initialBytes": 18506,
+    "overflow": false,
+    "initialPaths": [
+      "/",
+      "/style.css",
+      "/brief.js",
+      "/proof.js",
+      "/assets/panel-720.webp",
+      "/assets/demo-bot-poster.webp"
+    ],
+    "staticFileBytes": 92108,
+    "anchor": {
+      "ms": 50.69999999999999,
+      "settled": true,
+      "frames": 4,
+      "maxRafGap": 16.69999999999999,
+      "target": 4750.484375,
+      "y": 4750
+    },
+    "taskMs": 67.336,
+    "mediaRequests": [],
+    "external": [],
+    "errors": []
+  }
+]

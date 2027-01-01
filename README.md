@@ -1,86 +1,17 @@
-# Kirill's Portfolio
+# Kuv8lda Studio — portfolio release R17
 
-[Russian version](README-ru.md)
+Kirill's current portfolio preserves the public R16 layout and contact form. The historical personal site is the original GitHub `main` commit `a506bd376a2200c6f1444f14337edf3e1b30ad2a`; do not overwrite or delete it. The release includes the original end-to-end bakery-order video (28.24 s, H.264, 1280×800, no audio), current tested screenshots of the order list and mobile analytics with synthetic data, the existing dialogue playback, and a link to the isolated interactive panel at `https://panel.kuv8lda.dev/demo/admin`. Confirm that public demo route is ready before publishing. The private owner panel is not linked. Construction example `/construction/` uses an independently verified public document; no real client work is claimed.
 
-A Python developer's portfolio website built with pure HTML, CSS, and JavaScript. No build tools, frameworks, or npm dependencies are required.
+## Run locally
 
-## Demonstration
-The first screen immediately demonstrates a working product. Below is the end-to-end video: a customer places an order in Telegram, and it instantly appears in the admin panel.
+From the release checkout, with optional separately staged assets at `site/media/order-demo-v1.mp4`, `site/media/order-demo-v1.vtt`, and `site/construction/vor-checked.xlsx`, run `python -m http.server 8000 --bind 127.0.0.1 --directory site` and open `http://127.0.0.1:8000/`. If the static QA ZIP intentionally omits the media, copy the exact original from GitHub history with `git show a506bd376a2200c6f1444f14337edf3e1b30ad2a:assets/demo-bot.mp4 > site/media/order-demo-v1.mp4` after creating the directory, or use `local-media-server.py` in the local QA workspace (maps only exact asset URLs). Original MP4 SHA256 `88b6dd9d8df20d700620fe4f96caac38fd05624c51cd791d9934279b6729d54c`; Git blob `da7531f4d9a343ec52fef63c36aacd04a829c573`. Do not re-encode or substitute. Public server serves it at same-origin `/media/order-demo-v1.mp4`, video/mp4, with checked immutable bytes; XLSX is separately staged at `/construction/vor-checked.xlsx` (SHA256 `df7bddf242016bda5fde8b923e9f26bb95c6f4d096b361230916d8669753922d`). They are excluded from `coding_static_validate_v1` static ZIP because the approved runtime forbids all three suffixes. Its exact source paths may exist in the Git release branch separately from the QA ZIP.
 
-https://github.com/user-attachments/assets/31dadc71-5a85-493f-91d3-c46353c4af46
+The brief frontend submits only to same-origin `/api/brief`; the backend and Telegram credentials are not part of this source. Local static server intentionally cannot send a brief. A validated backend only returns `{ok:true}` after acceptance, and the UI preserves the form on failure. No tokens, personal data or commercial results are included. The portfolio screenshots are test instances with synthetic order records.
 
-**Frame 1: Main Screen (Python + Telegram Bot)**
-The first screen immediately demonstrates a working product: a video showing a Telegram bot processing an order. The cinematic scroll changes three frames using native `position: sticky` and `requestAnimationFrame`.
-<img width="1440" height="900" alt="Main screen" src="assets/portfolio-desktop.png" />
+## Verification
 
-**Frame 2: Admin Panel Orders**
-The second screen demonstrates the backend part of the ecosystem (Flask + SQLite) with a browser frame mockup.
-<img width="1440" height="900" alt="Admin Panel" src="assets/portfolio-frame-2.png" />
+Playwright 1.62.1 + portable Chromium 158.0.8127.0 from pinned R12; four viewports 320/390/768/1440, keyboard activation, controls/focus, real H.264 playback, gallery image decode, no MP4 until explicit play, no unexpected JS/network/overflow. Axe no violations; the source has no audio, six optional visual-description VTT cues load after explicit playback and caption selection. Missing-media fallback still displays the real poster; construction page and XLSX mapped local route passed. The R16 brief tests use mocked responses only (no external Telegram) and passed 4 viewports. Humanizer RU 3.35.0 local scanner evaluated only new Russian text (92, zero hard bans/markers). Original source and existing user contact are preserved; no send, deployment, DNS or GitHub push from this QA run.
 
-**Frame 3: This Portfolio Website**
-The third screen focuses on frontend skills: pure HTML, CSS, and Vanilla JS with dark theme and responsive animations.
-<img width="1440" height="900" alt="This website" src="assets/portfolio-frame-3.png" />
+Local performance comparison, three cold contexts per variant × two profiles. Mobile 390×844, artificial 4× CPU, 100 ms latency and 1.6 Mbit/s; desktop 1440×900, 1× CPU, 20 ms, 10 Mbit/s. Median navigation anchor settle 1360.7→48.2 ms mobile; 1116.1→47.9 ms desktop. Median sum of local static file sizes requested before interaction 85,466→58,968 B mobile; 162,916→92,108 B desktop (not wire bytes). Median page load event 488.9→523 ms mobile, 106.7→105.4 ms desktop; no claim that network load universally improved. No video prefetch. Forced smooth-scroll explained 1.1–1.4 s artificial visible delay; removing it reduces wait, but the user's actual device/route slowdown is not conclusively diagnosed. Results measured on the local candidate before the tiny final construction link/copy addition, which was separately tested. No production benchmark or sales result.
 
-**Process Section**
-A dedicated section explaining the workflow from idea to launch, giving potential clients confidence in the development process.
-<img width="1440" height="900" alt="Work Process" src="assets/portfolio-process.png" />
-
-### Mobile Adaptability
-Full support for mobile devices. On screens smaller than 900px, the complex grid and cinematic scroll rearrange into a convenient, readable column.
-
-| Main Screen | Admin Panel | Process |
-| :---: | :---: | :---: |
-| <img src="assets/portfolio-mobile-hero.png" width="250" alt="Mobile Main"> | <img src="assets/portfolio-mobile-frame-2.png" width="250" alt="Mobile Admin"> | <img src="assets/portfolio-mobile-process.png" width="250" alt="Mobile Process"> |
-
-## Technical Features
-
-* **Zero Build Step:** The project is started by simply opening `index.html` or through any static server. It does not require `npm install`.
-* **Vanilla JS:** All logic (cinematic frame switching on scroll, magnetic buttons) is written in pure JavaScript without heavy libraries.
-* **Accessibility (A11Y):** Support for keyboard navigation (Tab, Focus), semantic layout, and hidden headers for screen readers.
-* **Performance:** Animations are strictly tied to `transform` and `opacity` to avoid layout thrashing. Images are loaded lazily (`loading="lazy"`).
-* **Reduced Motion:** If the user has a motion restriction enabled in their OS (`prefers-reduced-motion`), animations are automatically disabled, the video pauses, and content is displayed sequentially in a static layout.
-
-## Running locally
-
-Python 3 is required:
-
-```sh
-python3 serve.py
-```
-
-Open http://127.0.0.1:8080/. To use another port, run `python3 serve.py --port 8081`. The server listens on `127.0.0.1` only; use `--bind` to change the address. This server is intended for local preview, not for hosting the website.
-
-You can also open `index.html` without a server. An internet connection is required to load Google Fonts; otherwise, the browser uses a system font.
-
-## Project structure
-
-- `index.html`: text, projects, links, and FAQ.
-- `styles.css`: styling and responsive layout.
-- `main.js`: frame transitions on scroll and animations.
-- `assets/demo-bot.mp4`: a recording of the bot in action.
-- `assets/projects/`: screenshots of projects and the website.
-- `serve.py`: local server.
-- `screenshot.py`: updates `assets/projects/vizitka.png`.
-- [DESIGN.md](DESIGN.md): website design and behavior.
-
-## How it works
-
-As you scroll, JavaScript switches between three frames and updates the frame number and progress indicator. Links with a magnetic effect move toward the mouse pointer.
-
-When `prefers-reduced-motion` is enabled or on short screens, the frames appear one after another. The same order is preserved without JavaScript. With `prefers-reduced-motion`, video does not autoplay and the magnetic effect is disabled. The background animation runs for up to five seconds while visible; it is disabled on mobile screens, when reduced motion is enabled, and in forced-colors mode.
-
-## Checking changes
-
-Check all three frames while scrolling, project links, the video, and the FAQ. Repeat the checks on a narrow screen and with `prefers-reduced-motion` enabled. Without JavaScript, all three frames should appear one after another.
-<<<<<<< HEAD
-
-There are no automated tests in this project.
-
-Tests use mocks and do not require network access. Additional decisions are documented in [DECISIONS.md](DECISIONS.md), and Telegram interface guidelines are in [docs/TELEGRAM_UX.md](docs/TELEGRAM_UX.md).
-=======
-
-There are no automated tests in this project.
-
-Tests use mocks and do not require network access. Additional decisions are documented in [DECISIONS.md](DECISIONS.md), and Telegram interface guidelines are in [docs/TELEGRAM_UX.md](docs/TELEGRAM_UX.md).
-
->>>>>>> 80420f5 (Delete artifacts and local scripts)
+Construction case: original text and numbers identical; strict CSP-compatible external CSS, native section, caption class, uppercase doctype. Actual deployed CSP browser test 4 viewport including table scroll and XLSX. VTT SHA256 `999d3f05906df1ea97663ea132cb119c1782f5c0b6c5320ad544a56ae58c92ff`, Git blob `be98257cfcf7944ec8f5e20f687ef7f06441332d`; serve same-origin `/media/order-demo-v1.vtt` as `text/vtt`.

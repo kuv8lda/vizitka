@@ -1,0 +1,90 @@
+[
+  {
+    "w": 320,
+    "h": 640,
+    "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+    "background": "rgb(248, 250, 248)",
+    "overflow": false,
+    "tableWidth": 282,
+    "tableScroll": 540,
+    "captionPadding": "8px",
+    "captionAlign": "left",
+    "tableFocus": true,
+    "tableMoved": true,
+    "axe": {
+      "v": [],
+      "i": [
+        "color-contrast"
+      ]
+    },
+    "xlsx": true,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+    "background": "rgb(248, 250, 248)",
+    "overflow": false,
+    "tableWidth": 352,
+    "tableScroll": 540,
+    "captionPadding": "8px",
+    "captionAlign": "left",
+    "tableFocus": true,
+    "tableMoved": true,
+    "axe": {
+      "v": [],
+      "i": [
+        "color-contrast"
+      ]
+    },
+    "xlsx": true,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+    "background": "rgb(248, 250, 248)",
+    "overflow": false,
+    "tableWidth": 705,
+    "tableScroll": 705,
+    "captionPadding": "8px",
+    "captionAlign": "left",
+    "tableFocus": true,
+    "tableMoved": true,
+    "axe": {
+      "v": [],
+      "i": []
+    },
+    "xlsx": true,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+    "background": "rgb(248, 250, 248)",
+    "overflow": false,
+    "tableWidth": 902,
+    "tableScroll": 902,
+    "captionPadding": "8px",
+    "captionAlign": "left",
+    "tableFocus": true,
+    "tableMoved": true,
+    "axe": {
+      "v": [],
+      "i": []
+    },
+    "xlsx": true,
+    "ext": [],
+    "errors": [],
+    "bad": []
+  }
+]
