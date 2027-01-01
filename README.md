@@ -2,7 +2,7 @@
 
 [Russian version](README-ru.md)
 
-**Current website:** [kuv8lda.dev](https://kuv8lda.dev/) runs the verified [R17 release](https://github.com/kuv8lda/vizitka/tree/release/r17-portfolio), including the original order recording, interactive panel demo, and Telegram brief form. The source and screenshots below describe the historical original portfolio retained on this branch.
+**Current website:** [kuv8lda.dev](https://kuv8lda.dev/) runs the verified [R19 release](https://github.com/kuv8lda/vizitka/tree/release/r19-portfolio), including four practical cases, the original order recording, free-choice bakery browser demo, interactive panel demo, and Telegram brief form. The source and screenshots below describe the historical original portfolio retained on this branch.
 
 A Python developer's portfolio website built with pure HTML, CSS, and JavaScript. No build tools, frameworks, or npm dependencies are required.
 
@@ -74,15 +74,4 @@ When `prefers-reduced-motion` is enabled or on short screens, the frames appear 
 ## Checking changes
 
 Check all three frames while scrolling, project links, the video, and the FAQ. Repeat the checks on a narrow screen and with `prefers-reduced-motion` enabled. Without JavaScript, all three frames should appear one after another.
-<<<<<<< HEAD
-
-There are no automated tests in this project.
-
-Tests use mocks and do not require network access. Additional decisions are documented in [DECISIONS.md](DECISIONS.md), and Telegram interface guidelines are in [docs/TELEGRAM_UX.md](docs/TELEGRAM_UX.md).
-=======
-
-There are no automated tests in this project.
-
-Tests use mocks and do not require network access. Additional decisions are documented in [DECISIONS.md](DECISIONS.md), and Telegram interface guidelines are in [docs/TELEGRAM_UX.md](docs/TELEGRAM_UX.md).
-
->>>>>>> 80420f5 (Delete artifacts and local scripts)
+The historical source has no automated test suite. For the current deployed site, see the R19 verification notes.
