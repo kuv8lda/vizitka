@@ -1,5 +1,7 @@
 # Kuv8lda Studio — portfolio release R17
 
+**Published 2027-01-01.** [Live portfolio](https://kuv8lda.dev/) and [construction case](https://kuv8lda.dev/construction/); VPS QA verified the 19-file release, exact HTTPS HTML/media hashes, original video's byte-range response, and two independent public demo sessions with owner API access denied. External cloud-browser network performance was not verified.
+
 Kirill's current portfolio preserves the public R16 layout and contact form. The historical personal site is the original GitHub `main` commit `a506bd376a2200c6f1444f14337edf3e1b30ad2a`; do not overwrite or delete it. The release includes the original end-to-end bakery-order video (28.24 s, H.264, 1280×800, no audio), current tested screenshots of the order list and mobile analytics with synthetic data, the existing dialogue playback, and a link to the isolated interactive panel at `https://panel.kuv8lda.dev/demo/admin`. Confirm that public demo route is ready before publishing. The private owner panel is not linked. Construction example `/construction/` uses an independently verified public document; no real client work is claimed.
 
 ## Run locally
